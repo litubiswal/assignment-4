@@ -1,0 +1,212 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: #313131;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(6,1fr);
+    grid-template-areas: 
+    "left-top left-top center-top1 center-top2 right-top"
+    "left-top left-top center-top1 center-top2 right-center-top"
+    "left-center1 left-center2 center-bottom center-bottom right-center-top"
+    "left-center1 left-center2 center-bottom center-bottom right-center-bottom"
+    "left-bottom left-bottom left-bottom right-bottom right-bottom"
+    "left-bottom left-bottom left-bottom right-bottom right-bottom";
+    gap: 5px;
+
+}
+.left-top{
+    grid-area: left-top;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.lt-logo{
+    border: none;
+    display: flex;
+    gap: 5px;
+}
+.lt-logo i{
+    font-size: larger;
+    color: black;
+    background-color: white;
+    border-radius: 50%;
+    margin: 3px;
+    padding-left: 5px;
+}
+.lt-text{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.lt-text p{
+    opacity: 0.4;
+}
+.left-center1{
+    grid-area: left-center1;
+    background-image:url('https://t3.ftcdn.net/jpg/02/43/12/34/360_F_243123463_zTooub557xEWABDLk0jJklDyLSGl2jrr.jpg');
+    background-position:center;
+    background-size: cover;
+}
+.left-center2{
+    grid-area: left-center2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3px;
+
+}
+.lc-text{
+    border: none;
+    display:flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.lc-logo{
+    height: 30%;
+    border: none;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 4px;
+    padding-bottom: 10px;
+}
+.left-bottom{
+    grid-area: left-bottom;
+    display: flex;
+    align-items: center;
+    color: white;
+    
+}
+.center-top1{
+    grid-area: center-top1;   
+    background-image: url('https://images.stockcake.com/public/3/b/f/3bf5a394-3602-424a-84a0-e57b7695d891_large/hand-holding-smartphone-stockcake.jpg');
+    background-size: cover;
+    background-position: center;  
+}
+.center-top2{
+    grid-area: center-top2;
+    background-image: url('https://unblast.com/wp-content/uploads/2020/02/iPad-in-Hands-Mockup-1.jpg');
+    background-size: cover;
+    background-position: right;
+}
+.center-bottom{
+    grid-area: center-bottom;
+    background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsZDl4BQ03kvg7rBXIzUmyFPObZxLzXFKjkTZ5TkpYA0EFDWuK_Gka4zh0GMsIs7wnSJZ8plceQCqmHU-8J2-3fKjcW9Aa_vmYJ1mW9614Nb4wc7HBf_Or7Ye_7v2mrpV7zEtZPdnOt_Id4CbBp4IiBXAqR68fmRtguQt_hc8zAlWcClxP-HcC8VCUtA/s4500/Midnight%20Blade%20and%20Weeping%20Ghost%20Pistol.webp');
+    background-position: center;
+    background-size: cover;
+}
+.right-top{
+    grid-area: right-top;
+    border: none;
+    background-color: #313131;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    padding: 3px;
+    gap: 4px;
+}
+.rt-logo{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.5;
+}
+.right-center-top{
+    grid-area: right-center-top;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 5%;
+
+}
+.rct-text{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.rct-text h5{
+    opacity: 0.4;
+}
+.rct-logo{
+    border: none;
+    padding-left: 80%;
+}
+.right-center-bottom{
+    grid-area: right-center-bottom;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right-center-bottom i{
+    font-size: 40px;
+    color: #111111;
+}
+.right-bottom{
+    grid-area: right-bottom;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3%;
+
+}
+main div{
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color:#212121;
+}
+.lb-text{
+    border: none;
+    width: 60%;
+    height: 100%;
+    padding: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+.lb-text h1{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.lb-text p{
+    font-size: 12px;
+    opacity: 0.4;
+}
+.left-bottom img{
+    width: 40%;
+    height: 70%;
+}
+.rb-text{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.rb-text h5,p{
+    opacity: 0.4;
+}
+
+.rb-logo{
+    border: none;
+    font-size: 30px;
+    padding-left: 80%;
+}
